@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Vatsal M T
+# 👋 Hi, I'm Vatsal Trivedi
 
 🎯 **SOC Analyst | Cybersecurity Engineer | Cloud Security Enthusiast**  
 🛡️ 2+ years of experience in threat detection, compliance audits, and secure infrastructure design.
