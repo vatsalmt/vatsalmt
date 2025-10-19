@@ -1,53 +1,59 @@
-# 👋 Hi, I'm Vatsal Trivedi
+# 👋 Hi, I'm Vatsal M T
 
-🎯 **SOC Analyst | Cybersecurity Professional**  
-🛡️ 2+ years of experience securing systems, auditing critical infrastructure, and building SOCs from scratch.
+🎯 **SOC Analyst | Cybersecurity Engineer | Cloud Security Enthusiast**  
+🛡️ 2+ years of experience in threat detection, compliance audits, and secure infrastructure design.
 
 ---
 
 ## 💼 About Me
 
-- 🔐 I'm a passionate **SOC Analyst** with hands-on experience in:
-  - Setting up full-scale **SOC environments** from scratch
-  - Conducting **audits** for:
+- 🔐 I'm a dedicated **SOC Analyst** and cybersecurity professional with:
+  - Hands-on **SOC setup** experience from the ground up
+  - Conducted **audits** for:
     - 🏦 Banks
     - 📊 SEBI-registered stock brokers
     - 🏭 Manufacturing companies
-  - Implementing **GRC frameworks** (Governance, Risk, and Compliance)
-  - Writing policies and ensuring regulatory compliance
+  - Implemented **GRC frameworks** and **vulnerability management programs**
+  - Designed **custom SIEM use cases** and detection rules
 
-- 🧰 I also take on **SysAdmin responsibilities**:
-  - Managing **Active Directory**, configuring **firewalls**, and setting up security rules
-  - Designing **security architecture** tailored to company needs
-  - Creating secure **network topologies** and **incident response playbooks**
+- 🧰 Also experienced in:
+  - **SysAdmin tasks** – Active Directory, firewall rules, server hardening
+  - Building secure **AWS cloud environments**
+  - Creating detailed **network diagrams** and **security architecture maps**
+  - Managing **vulnerability assessments** and **patch management cycles**
 
 ---
 
-## 🛠️ Skills & Tools
+## 🧠 Skills & Tools
 
 | Domain | Skills |
 |--------|--------|
-| 🔍 SOC & Monitoring | SIEM (e.g. Wazuh), Log Analysis, Threat Hunting |
-| 🛡️ GRC & Auditing | ISO 27001, RBI/SEBI Guidelines, Internal Audits |
-| 🖥️ SysAdmin | Active Directory, Firewalls (pfSense, Fortinet), Network Hardening |
-| 🏗️ Security Architecture | Network Segmentation, Risk Assessment, Incident Response Design |
+| 🛰️ SOC & SIEM | Wazuh, OSSIM, Suricata, Custom Use Cases, Threat Detection |
+| 🔒 Auditing & GRC | ISO 27001, RBI/SEBI Guidelines, Risk Assessment, Compliance |
+| 🖥️ Infrastructure | Active Directory, pfSense, Fortinet, Hardening, DNS/LDAP |
+| ☁️ Cloud Security | AWS IAM, VPC, Security Groups, GuardDuty, S3 Policies |
+| 🛠️ Vulnerability Mgmt | Nessus, OpenVAS, CVSS Analysis, Patch Cycles |
+| 🗺️ Network Design | Architecture Diagrams, Segmentation, Zero Trust Models |
 
 ---
 
-## 🚀 Projects Highlights
+## 📌 Project Highlights
 
-- 🏢 **SOC Setup for mid-sized IT firm** – Deployed open-source SIEM, alerting workflows, and 24/7 monitoring.
-- 🔐 **Internal Audits for Financial Institutions** – Security audits for banks and SEBI brokers under compliance mandates.
-- 📋 **GRC Automation** – Built frameworks for compliance tracking and risk management.
-- 🏗️ **Security Design** – Architected secure infrastructure from zero trust models to disaster recovery planning.
+- 🏢 **SOC Setup from Scratch** – Designed log pipelines, alerts, playbooks using open-source SIEM (Wazuh).
+- 📊 **Custom SIEM Use Cases** – Developed tailored detection rules for suspicious logins, lateral movement, and data exfiltration.
+- ☁️ **Cloud Security in AWS** – Configured IAM, VPCs, CloudTrail, GuardDuty, S3 encryption & access control.
+- 🧩 **Network Architecture Design** – Created detailed maps & segmentation strategies for corporate environments.
+- 🔍 **Vulnerability Management** – Deployed scanners, tracked CVEs, led patch management lifecycle.
+- 🧾 **Audit Work** – Performed internal audits for financial institutions and manufacturers.
 
 ---
 
 ## 🔗 Connect with Me
 
 - [GitHub](https://github.com/vatsalmt)
-- [LinkedIn](https://www.linkedin.com/in/your-profile/) <!-- Replace with your LinkedIn URL -->
+- [LinkedIn](https://www.linkedin.com/in/vatsal-trivedi18/)
+- [Gitbook](https://amdsec.gitbook.io/syslog-center/)
 
 ---
 
-> “Security isn’t just a tool — it’s a culture.” 🧠
+> “You don’t build security once — you build it every day.” 🔐
